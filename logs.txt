@@ -1,0 +1,6 @@
+2024-11-12 10:22:01 ERROR User login failed
+2024-11-12 10:22:05 INFOERROR  User requested password reset
+2024-11-12 10:24:35 ERROR Payment gateway timeout
+2024-11-12 10:25:44 WARNING Low disk space
+2024-11-12 10:26:55 INFO  Scheduled job completed
+2024-11-12 10:28:10 ERROR Database connection lost

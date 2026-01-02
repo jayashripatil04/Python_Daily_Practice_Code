@@ -1,0 +1,8 @@
+emp_id,name,department,salary
+1,Anita,HR,52000
+2,Meena,IT,75000
+3,Rohit,IT,68000
+4,Karan,Finance,INVALID
+5,Sneha,HR,58000
+6,John,Operations,62000
+7,Maria,IT,NOT_AVAILABLE
